@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Student Transportation System | Design Thinking</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&family=Orbitron:wght@400;700&family=Michroma&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="progress-container">
+        <div class="progress-bar"></div>
+    </div>
+
+    <div class="bg-elements">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+        <div class="grid-overlay"></div>
+    </div>
+
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <span class="loader-text">INITIALIZING</span>
+            <div class="loader-bar"></div>
+        </div>
+    </div>
+
+    <div class="cursor-glow"></div>
+
+    <main id="main-content">
+        <!-- Section 1: Title -->
+        <section id="hero" class="panel">
+            <div class="vignette"></div>
+            <div class="content">
+                <h2 class="subtitle fade-in">Applying Design Thinking to a Daily Problem</h2>
+                <h1 class="title slide-up">Student<br><span class="gradient-text neon-glow">Transportation</span> Issues
+                </h1>
+                <div class="user-info fade-in">
+                    <p>Name: <span class="special-font">G.Varshini</span></p>
+                    <p>Section: <span class="special-font">CSE A</span></p>
+                </div>
+                <button class="btn-start glow-btn">START PRESENTATION</button>
+            </div>
+            <div class="scroll-indicator">
+                <span>SCROLL TO BEGIN</span>
+                <div class="mouse"></div>
+            </div>
+        </section>
+
+        <!-- Section 2: Empathize -->
+        <section id="empathize" class="panel">
+            <div class="content">
+                <h2 class="section-title">01 / Empathize</h2>
+                <h3 class="slide-subtitle">Understanding Student Problems</h3>
+                <div class="problem-grid">
+                    <div class="problem-card glass">
+                        <div class="icon-box" id="icon-overcrowded"></div>
+                        <h3>Overcrowded Buses</h3>
+                        <p>Buses are consistently packed, causing discomfort and safety risks.</p>
+                    </div>
+                    <div class="problem-card glass">
+                        <div class="icon-box" id="icon-waiting"></div>
+                        <h3>Accuracy Issues</h3>
+                        <p>Bus timings are not accurate, leading to scheduling conflicts.</p>
+                    </div>
+                    <div class="problem-card glass">
+                        <div class="icon-box" id="icon-missed"></div>
+                        <h3>Long Wait Times</h3>
+                        <p>Students spend hours at stops due to inconsistent service.</p>
+                    </div>
+                    <div class="problem-card glass">
+                        <div class="icon-box" id="icon-tracking"></div>
+                        <h3>Lack of Tracking</h3>
+                        <p>No live tracking of bus location causes anxiety and missed rides.</p>
+                    </div>
+                </div>
+                <p class="section-insight">Result: Causes stress and delays to academic classes.</p>
+            </div>
+        </section>
+
+        <!-- Section 3: Define -->
+        <section id="define" class="panel">
+            <div class="content">
+                <h2 class="section-title">02 / Define</h2>
+                <div class="problem-statement glass">
+                    <h3 class="slide-subtitle">Problem Statement</h3>
+                    <p class="reveal-text">"Students need a <span>reliable</span> and <span>efficient</span>
+                        transportation system because current college transport causes <span>delays</span>,
+                        <span>overcrowding</span>, and <span>uncertainty</span> in arrival times."</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Ideate -->
+        <section id="ideate" class="panel">
+            <div class="content">
+                <h2 class="section-title">03 / Ideate</h2>
+                <h3 class="slide-subtitle">Possible Solutions</h3>
+                <div class="solution-container">
+                    <div class="solution-card glass parallax" data-speed="0.1">
+                        <h3>Live Bus Tracking App</h3>
+                        <p>Real-time location and arrival notifications.</p>
+                    </div>
+                    <div class="solution-card glass parallax" data-speed="0.2">
+                        <h3>Seat Availability System</h3>
+                        <p>Smart sensors to check occupancy in real-time.</p>
+                    </div>
+                    <div class="solution-card glass parallax" data-speed="0.3">
+                        <h3>Smart Bus Pass</h3>
+                        <p>Efficient boarding with QR-based digital passes.</p>
+                    </div>
+                    <div class="solution-card glass parallax" data-speed="0.4">
+                        <h3>Carpool System</h3>
+                        <p>Peer-to-peer ride sharing for off-route areas.</p>
+                    </div>
+                    <div class="solution-card glass parallax" data-speed="0.15">
+                        <h3>Route Optimization</h3>
+                        <p>AI-driven pathfinding to minimize transit time.</p>
+                    </div>
+                    <div class="solution-card glass parallax" data-speed="0.25">
+                        <h3>Notification System</h3>
+                        <p>Alerts before the bus arrives at your stop.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Prototype -->
+        <section id="prototype" class="panel">
+            <div class="content">
+                <h2 class="section-title">04 / Prototype</h2>
+                <h3 class="slide-subtitle">Smart Bus Tracking System</h3>
+                <div class="flow-diagram">
+                    <div class="node-container">
+                        <div class="node glass" id="bus-node">
+                            <div class="node-icon">🚌</div>
+                            <span>Bus GPS</span>
+                        </div>
+                        <div class="connector pulse-line"></div>
+                        <div class="node glass" id="server-node">
+                            <div class="node-icon">☁️</div>
+                            <span>Cloud Server</span>
+                        </div>
+                        <div class="connector pulse-line"></div>
+                        <div class="node glass" id="app-node">
+                            <div class="node-icon">📱</div>
+                            <span>Mobile App</span>
+                        </div>
+                        <div class="connector pulse-line"></div>
+                        <div class="node glass" id="student-node">
+                            <div class="node-icon">🎓</div>
+                            <span>Students</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="prototype-features glass">
+                    <ul>
+                        <li>Live Location Tracking</li>
+                        <li>Arrival Notifications</li>
+                        <li>Seat Availability Status</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Test -->
+        <section id="test" class="panel">
+            <div class="content">
+                <h2 class="section-title">05 / Test</h2>
+                <h3 class="slide-subtitle">Validation Strategy</h3>
+                <div class="timeline">
+                    <div class="timeline-item glass">
+                        <div class="time">STEP 1</div>
+                        <h3>Pilot Test</h3>
+                        <p>Testing with one bus on a major route.</p>
+                    </div>
+                    <div class="timeline-item glass">
+                        <div class="time">STEP 2</div>
+                        <h3>Feedback</h3>
+                        <p>Collecting direct feedback from students.</p>
+                    </div>
+                    <div class="timeline-item glass">
+                        <div class="time">STEP 3</div>
+                        <h3>Measurement</h3>
+                        <p>Measuring wait time reduction accuracy.</p>
+                    </div>
+                    <div class="timeline-item glass">
+                        <div class="time">STEP 4</div>
+                        <h3>Improvement</h3>
+                        <p>Refining the system based on data.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: Insights -->
+        <section id="insights" class="panel">
+            <div class="content">
+                <h2 class="section-title">06 / Insights & Reflection</h2>
+                <div class="reflection-grid">
+                    <div class="reflection-card glass">
+                        <h3>Insights</h3>
+                        <p>Understanding student problems helped us create a smart, data-driven transportation solution.
+                        </p>
+                    </div>
+                    <div class="reflection-card glass">
+                        <h3>Reflection</h3>
+                        <p>Design thinking encourages creativity and user-focused solutions to solve real-life problems
+                            effectively.</p>
+                    </div>
+                </div>
+                <div class="infographic">
+                    <div class="info-stat glass">
+                        <span class="range">50 - <span class="number" data-target="70">70</span>%</span>
+                        <span class="label">Wait Time Reduction</span>
+                    </div>
+                    <div class="info-stat glass">
+                        <span class="range">80 - <span class="number" data-target="90">90</span>%</span>
+                        <span class="label">Student Satisfaction</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 8: Thank You -->
+        <section id="thankyou" class="panel">
+            <div class="content">
+                <h1 class="thanks-text slide-up">THANK YOU</h1>
+
+
+                <div class="social-icons">
+                    <!-- Icons placeholder -->
+                </div>
+            </div>
+            </div>
+            <div class="final-glow"></div>
+        </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
